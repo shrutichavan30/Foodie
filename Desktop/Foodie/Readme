@@ -1,0 +1,108 @@
+
+# 🍔 CraveBite – Food Delivery Website
+
+CraveBite is a modern and responsive food delivery website designed to provide users with a smooth and convenient online food ordering experience. Users can explore delicious food items, search dishes, filter food categories, manage their shopping cart, and place demo orders through a simple checkout process.
+
+## 🚀 Features
+
+- **Home Page:** Attractive landing page with promotional banners and popular food items.
+- **Food Menu:** Browse different food items with images, descriptions, prices, and ratings.
+- **Search Functionality:** Search for food items by name or category.
+- **Category Filtering:** Filter food items by Burgers, Pizza, Pasta, Drinks, and Desserts.
+- **Shopping Cart:** Add and remove food items from the cart.
+- **Quantity Management:** Increase or decrease the quantity of selected items.
+- **Price Calculation:** Automatic calculation of subtotal, delivery charges, taxes, and total amount.
+- **Checkout:** Enter customer details and delivery address.
+- **Order Confirmation:** Generate a unique order ID after successful demo order placement.
+- **Local Storage:** Persist cart data and demo orders in the browser.
+- **Responsive Design:** Optimized for desktop, tablet, and mobile devices.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Website functionality and interactivity |
+| Font Awesome | Icons |
+| Google Fonts | Typography |
+| Local Storage | Cart and order data persistence |
+| Unsplash | Food images |
+
+## 📂 Project Structure
+
+CraveBite/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+
+## ⚙️ Installation & Setup
+
+1. Clone this repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd cravebite
+   ```
+
+3. Open the project in Visual Studio Code.
+
+4. Install the Live Server extension in VS Code.
+
+5. Right-click `index.html` and select **Open with Live Server**.
+
+6. The website will open in your default browser.
+
+## 🛒 How to Use
+
+1. Open the homepage.
+2. Click on **Order Now** or **View All** to explore the food menu.
+3. Browse food items or use the search and category filters.
+4. Click **Add** to add products to your shopping cart.
+5. Open the cart to manage quantities or remove products.
+6. Review your order summary.
+7. Proceed to checkout and enter your delivery details.
+8. Select a payment option and place your demo order.
+9. View your order confirmation and generated order ID.
+
+## 💰 Pricing Information
+
+The website currently uses the following demo pricing rules:
+
+- Delivery Fee: ₹40
+- Tax: 5% of the subtotal
+- Total Amount: Subtotal + Delivery Fee + Tax
+
+## 🔮 Future Improvements
+
+The following features can be added in future versions:
+
+- User registration and login authentication.
+- Backend integration using Node.js and Express.js.
+- MongoDB database integration.
+- Real payment gateway integration using Razorpay.
+- Live order tracking.
+- Admin dashboard for managing food items and orders.
+- Restaurant management system.
+- Order history and customer profiles.
+
+## ⚠️ Disclaimer
+
+CraveBite is currently a frontend demonstration project. Orders and cart information are stored in browser Local Storage.
+
+No real payments are processed, and no actual food delivery services are provided.
+
+## 👨‍💻 Author
+
+Developed as a food delivery website project using HTML, CSS, and JavaScript.
+
+---
+
+**CraveBite – Good Food. Great Mood. ❤️**
